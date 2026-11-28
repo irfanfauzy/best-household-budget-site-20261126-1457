@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anggaran Keluarga — Rumah Tangga</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">🏠 Rumah Tangga</a>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#/" data-nav="dashboard">Dasbor</a>
+    <a href="#/transaksi" data-nav="transactions">Transaksi</a>
+    <a href="#/anggaran" data-nav="budgets">Anggaran</a>
+    <a href="#/tabungan" data-nav="goals">Tabungan</a>
+    <a href="#/tagihan" data-nav="bills">Tagihan</a>
+    <a href="#/laporan" data-nav="reports">Laporan</a>
+  </nav>
+  <div class="monthbox">
+    <button id="prevMonth" type="button" aria-label="Bulan sebelumnya">‹</button>
+    <span id="monthLabel">November 2026</span>
+    <button id="nextMonth" type="button" aria-label="Bulan berikutnya">›</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <p>Data tersimpan di peramban ini saja (localStorage) — tidak ada akun, tidak ada data yang dikirim ke mana pun. Mata uang: Rupiah (Rp).</p>
+  <p><a href="#/laporan">Laporan bulanan</a> · <a href="#/tagihan">Tagihan jatuh tempo</a> · <a href="#/tabungan">Target tabungan</a></p>
+</footer>
+</body>
+</html>
